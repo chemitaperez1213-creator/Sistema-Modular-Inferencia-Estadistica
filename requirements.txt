@@ -1,0 +1,24 @@
+# Sistema Estadístico Modular — Módulos 1, 2, 3 y 4
+# Requiere Python 3.10 o superior.
+# Instalar con: pip install -r requirements.txt
+
+# --- Datos ---
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1      # motor de lectura/escritura para .xlsx / .xlsm
+xlrd>=2.0           # motor de lectura para .xls (formato Excel antiguo)
+
+# --- Motor estadístico ---
+scipy>=1.10
+statsmodels>=0.14
+sympy>=1.12
+
+# --- Interfaz gráfica ---
+PyQt6>=6.5
+
+# --- Visualización ---
+matplotlib>=3.7
+seaborn>=0.12
+
+# --- Reportes en PDF (Módulos 3 y 4, formato APA) ---
+reportlab>=4.0
