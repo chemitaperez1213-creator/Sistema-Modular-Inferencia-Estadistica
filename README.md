@@ -15,6 +15,9 @@ Sistema estadístico modular con GUI de escritorio (PyQt6).
   ajuste (R², razón de verosimilitud, pseudo-R², curva ROC), diagnóstico
   de residuos y reporte en PDF.
 
+Link de descarga Windows y Linux:
+https://drive.google.com/drive/folders/1Z2RUjrz0L3ZWR7Q3IGOQ_kPgemUZAJ5f?usp=sharing
+
 ## 1. Requisitos
 
 - Python **3.10 o superior**
